@@ -1,11 +1,5 @@
 [
   {
-    "licence": "ActivityCore",
-    "expire": "2026/12/16",
-    "max_devices": "all",
-    "allowed_devices": []
-  },
-  {
     "licence": "RAiDER",
     "expire": "7502/09/18",
     "max_devices": "1",
