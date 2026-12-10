@@ -6,11 +6,5 @@
     "allowed_devices": [
       "31aff3bd2b44bc81"
     ]
-  },
-  {
-    "licence": "C",
-    "expire": "2027/12/10",
-    "max_devices": "all",
-    "allowed_devices": []
   }
 ]
