@@ -39,5 +39,5 @@
   ],
   "targetpackage": "com.dts.freefiremax",
   "timedelete": 60000,
-  "server_status": false
+  "server_status": true
 }
