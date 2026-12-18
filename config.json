@@ -13,7 +13,6 @@
       "hash": "937986cf4358f90a2a561e7252c30dd8"
     }
   ],
-
   "delete_group_1": [
     "localConfig.json",
     "Assembly-CSharp-patch.bytes"
@@ -26,7 +25,6 @@
     "Assembly-CSharp-patch.bytes",
     "localConfig.json"
   ],
-
   "inject_switch1": [
     "localConfig.json",
     "Assembly-CSharp-patch.bytes"
@@ -39,8 +37,7 @@
     "localConfig.json",
     "Assembly-CSharp-patch.bytes"
   ],
-
   "targetpackage": "com.dts.freefiremax",
   "timedelete": 60000,
-  "server_status": true
+  "server_status": false
 }
