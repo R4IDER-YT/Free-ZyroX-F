@@ -15,10 +15,7 @@
   ],
   "delete_group_1": [],
   "delete_group_2": [],
-  "delete_group_3": [
-    "Assembly-CSharp-patch.bytes",
-    "localConfig.json"
-  ],
+  "delete_group_3": [],
   "inject_switch1": [
     "localConfig.json",
     "Assembly-CSharp-patch.bytes"
