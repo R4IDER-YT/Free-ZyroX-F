@@ -13,9 +13,7 @@
       "hash": "937986cf4358f90a2a561e7252c30dd8"
     }
   ],
-  "delete_group_1": [
-    "localConfig.json"
-  ],
+  "delete_group_1": [],
   "delete_group_2": [
     "Assembly-CSharp-patch.bytes",
     "localConfig.json"
