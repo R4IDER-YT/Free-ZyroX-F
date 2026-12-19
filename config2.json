@@ -1,7 +1,7 @@
 {
   "switch1": {
     "text": "Aim Bot",
-    "enabled": true
+    "enabled": false
   },
   "switch2": {
     "text": "Esp Mode",
