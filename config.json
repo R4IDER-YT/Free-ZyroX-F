@@ -14,8 +14,7 @@
     }
   ],
   "delete_group_1": [
-    "localConfig.json",
-    "Assembly-CSharp-patch.bytes"
+    "localConfig.json"
   ],
   "delete_group_2": [
     "Assembly-CSharp-patch.bytes",
